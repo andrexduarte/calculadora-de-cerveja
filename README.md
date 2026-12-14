@@ -1,75 +1,26 @@
-# Nuxt 3 Minimal Starter
+# Calculadora de Cerveja
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+**Latão, long neck ou garrafa de 600 ml: qual sai mais barato de verdade?**
 
-## Setup
+No supermercado, o preço da prateleira engana. Uma cerveja pode custar menos por unidade e mais por litro. A Calculadora de Cerveja faz a conta que importa: quanto custa o litro em cada recipiente.
 
-Make sure to install the dependencies:
+## Como funciona
+
+1. Você informa nome, volume em ml e preço de cada recipiente — pode adicionar quantos quiser.
+2. A calculadora converte tudo para preço por litro.
+3. O resultado mostra qual é o mais barato e o preço por litro de cada um, lado a lado.
+
+Sem cadastro, sem complicação. É a conta que você faria de cabeça no corredor do mercado, feita direito.
+
+## Tecnologia
+
+Feito com Nuxt 3 e Vue, com estilos em SCSS.
+
+## Como rodar
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm run dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm run build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm run preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+O servidor de desenvolvimento sobe em `http://localhost:3000`. Para produção: `npm run build` e `npm run preview`.
